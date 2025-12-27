@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PUMA Clone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="navbar">
+    <div class="logo">PUMA</div>
+    <nav>
+        <a href="#">Men</a>
+        <a href="#">Women</a>
+        <a href="#">Kids</a>
+        <a href="#">Sale</a>
+    </nav>
+    <button class="cart-btn">
+        Cart (<span id="cart-count">0</span>)
+    </button>
+</header>
+
+<section class="hero">
+    <h1>FOREVER FASTER</h1>
+    <p>New Arrivals 2025</p>
+    <button>Shop Now</button>
+</section>
+
+<section class="products">
+    <h2>Popular Products</h2>
+
+    <div class="product-grid">
+        <div class="product-card">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/389289/01/sv01/fnd/IND/w/640">
+            <h3>PUMA Sneakers</h3>
+            <p>₹3,999</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/676797/01/fnd/IND/w/640">
+            <h3>PUMA T-Shirt</h3>
+            <p>₹1,499</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa/global/079191/01/fnd/IND/w/640">
+            <h3>PUMA Backpack</h3>
+            <p>₹2,299</p>
+            <button onclick="addToCart()">Add to Cart</button>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2025 PUMA Clone | Akshith</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
